@@ -6,7 +6,7 @@
 .font-source-sans { font-family: 'Source Sans 3', sans-serif; }
 .font-nunito      { font-family: 'Nunito', sans-serif; }
 
-/* ── Knowledge Hub article body (rendered from Markdown) ─────────────── */
+/* ── Publications article body (rendered from Markdown) ─────────────── */
 @layer components {
   .article-body {
     font-family: 'Source Sans 3', 'Tiro Devanagari Sanskrit', sans-serif;

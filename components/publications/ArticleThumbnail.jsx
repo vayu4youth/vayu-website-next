@@ -1,4 +1,4 @@
-import { getCategory } from "@/lib/knowledge-hub/categories";
+import { getCategory } from "@/lib/publications/categories";
 
 // Shows the article's thumbnail image, or a styled placeholder in the site's
 // colours (with the article's category icons) when it doesn't have one yet.
@@ -30,7 +30,7 @@ export default function ArticleThumbnail({ article, className = "" }) {
                 ))}
             </div>
             <span className="text-xs font-bold uppercase tracking-[0.3em] text-[#790016]/70 font-['Nunito']">
-                VAYU Research
+                VAYU Publications
             </span>
         </div>
     );

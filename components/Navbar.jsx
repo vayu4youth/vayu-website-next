@@ -13,10 +13,10 @@ export default function Navbar() {
         { name: "About",  path: "/about",  icon: BookOpen },
         { name: "Team",   path: "/team",   icon: Users },
         { name: "Events", path: "/events", icon: Calendar },
-        { name: "Knowledge Hub", path: "/knowledge-hub", icon: Library },
+        { name: "Publications", path: "/publications", icon: Library },
     ];
 
-    // Highlight a section's link on its sub-pages too (e.g. an article inside the Knowledge Hub).
+    // Highlight a section's link on its sub-pages too (e.g. an article inside Publications).
     const isActive = (path) => (path === "/" ? pathname === "/" : pathname === path || pathname.startsWith(`${path}/`));
 
     return (

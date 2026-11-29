@@ -1,13 +1,13 @@
 ---
 # HOW TO ADD AN ARTICLE
 # 1. Copy this file and rename it, e.g. "my-new-article.md".
-#    The file name becomes the URL: vayuinternational.org/knowledge-hub/my-new-article
+#    The file name becomes the URL: vayuinternational.org/publications/my-new-article
 #    (lowercase, words joined with dashes). Files starting with "_" are ignored, so this one never shows up.
 # 2. Fill in the fields below, then write the article under the second "---" line.
-# 3. Optional thumbnail: put the image in /public/knowledge-hub/ and set
-#    thumbnail: "/knowledge-hub/your-image.jpg". Leave it as "" to use the styled placeholder.
+# 3. Optional thumbnail: put the image in /public/images/publications/ and set
+#    thumbnail: "/images/publications/your-image.jpg". Leave it as "" to use the styled placeholder.
 # 4. categories can be any of: philosophy, environment, health (one or more).
-#    Category names/icons are set in lib/knowledge-hub/categories.js.
+#    Category names/icons are set in lib/publications/categories.js.
 
 title: "Article Title"
 author: "Author Name"

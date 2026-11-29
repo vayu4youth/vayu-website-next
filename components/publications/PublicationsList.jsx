@@ -3,7 +3,7 @@ import React from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { BookOpenText } from "lucide-react";
-import { categories, getCategory } from "@/lib/knowledge-hub/categories";
+import { categories, getCategory } from "@/lib/publications/categories";
 import ArticleCard from "./ArticleCard";
 
 function FilterButton({ active, onClick, children, count }) {
@@ -30,14 +30,14 @@ function FilterButton({ active, onClick, children, count }) {
     );
 }
 
-export default function KnowledgeHub({ articles }) {
+export default function PublicationsList({ articles }) {
     const router = useRouter();
     const searchParams = useSearchParams();
     const param = searchParams.get("category");
     const selected = getCategory(param) ? param : null;
 
     const select = (slug) => {
-        router.replace(slug ? `/knowledge-hub?category=${slug}` : "/knowledge-hub", { scroll: false });
+        router.replace(slug ? `/publications?category=${slug}` : "/publications", { scroll: false });
     };
 
     const visible = selected ? articles.filter((a) => a.categories.includes(selected)) : articles;

@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ArrowLeft, ArrowRight, Calendar, Clock, User } from "lucide-react";
-import { getAllArticles, getArticle, toCard, formatDate } from "@/lib/knowledge-hub/articles";
-import { getCategory } from "@/lib/knowledge-hub/categories";
-import FadeIn from "@/components/knowledge-hub/FadeIn";
-import ArticleCard from "@/components/knowledge-hub/ArticleCard";
+import { getAllArticles, getArticle, toCard, formatDate } from "@/lib/publications/articles";
+import { getCategory } from "@/lib/publications/categories";
+import FadeIn from "@/components/publications/FadeIn";
+import ArticleCard from "@/components/publications/ArticleCard";
 
 export const dynamicParams = false;
 
@@ -19,13 +19,13 @@ export async function generateMetadata({ params }) {
     const article = getArticle(slug);
     if (!article) return {};
     return {
-        title: `${article.title} – VAYU Knowledge Hub`,
+        title: `${article.title} – VAYU Publications`,
         description: article.summary || undefined,
         openGraph: {
             title: article.title,
             description: article.summary || undefined,
             type: "article",
-            images: [article.thumbnail || "/knowledge-hub/vayu-research.png"],
+            images: [article.thumbnail || "/images/publications/vayu-publications.png"],
         },
     };
 }
@@ -54,10 +54,10 @@ export default async function ArticlePage({ params }) {
                 <div className="max-w-3xl mx-auto">
                     <FadeIn>
                         <Link
-                            href="/knowledge-hub"
+                            href="/publications"
                             className="inline-flex items-center gap-2 text-[#790016] hover:text-[#C42727] font-semibold font-['Playfair_Display'] mb-8 transition-colors"
                         >
-                            <ArrowLeft className="w-4 h-4" /> Knowledge Hub
+                            <ArrowLeft className="w-4 h-4" /> Publications
                         </Link>
 
                         {cats.length > 0 && (
@@ -65,7 +65,7 @@ export default async function ArticlePage({ params }) {
                                 {cats.map((cat) => (
                                     <Link
                                         key={cat.slug}
-                                        href={`/knowledge-hub?category=${cat.slug}`}
+                                        href={`/publications?category=${cat.slug}`}
                                         className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/60 backdrop-blur-sm border border-[#F09304]/30 text-sm font-bold text-[#D7572A] hover:bg-white/80 transition-colors font-['Nunito']"
                                     >
                                         <cat.icon className="w-4 h-4" /> {cat.name}
@@ -131,7 +131,7 @@ export default async function ArticlePage({ params }) {
                     )}
                     <div className="flex justify-center">
                         <Link
-                            href="/knowledge-hub"
+                            href="/publications"
                             className="px-8 py-4 bg-[#D7572A] text-white rounded-full font-['Playfair_Display'] hover:bg-[#DE6A10] transition-colors flex items-center gap-2"
                         >
                             All Articles <ArrowRight className="w-5 h-5" />

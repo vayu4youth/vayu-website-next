@@ -1,14 +1,14 @@
 "use client";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { getCategory } from "@/lib/knowledge-hub/categories";
+import { getCategory } from "@/lib/publications/categories";
 import ArticleThumbnail from "./ArticleThumbnail";
 
 export default function ArticleCard({ article }) {
     const cats = article.categories.map(getCategory).filter(Boolean);
 
     return (
-        <Link href={`/knowledge-hub/${article.slug}`} className="block h-full group">
+        <Link href={`/publications/${article.slug}`} className="block h-full group">
             <motion.div
                 whileHover={{ scale: 1.02 }}
                 className="h-full flex flex-col bg-white border border-orange-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300"
