@@ -8,9 +8,11 @@
 #    thumbnail: "/images/publications/your-image.jpg". Leave it as "" to use the styled placeholder.
 # 4. categories can be any of: philosophy, environment, health (one or more).
 #    Category names/icons are set in lib/publications/categories.js.
+# 5. reviewer is optional: it shows "Reviewed by ..." under the title. Leave it as "" to hide it.
 
 title: "Article Title"
 author: "Author Name"
+reviewer: ""
 date: "2026-01-31"
 categories: ["philosophy"]
 summary: "One or two sentences shown under the title on the article page and in link previews."

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ArrowLeft, ArrowRight, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Calendar, Clock, User } from "lucide-react";
 import { getAllArticles, getArticle, toCard, formatDate } from "@/lib/publications/articles";
 import { getCategory } from "@/lib/publications/categories";
 import FadeIn from "@/components/publications/FadeIn";
@@ -87,6 +87,9 @@ export default async function ArticlePage({ params }) {
                         <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-6 border-t border-[#F09304]/50 text-[#D7572A] font-['Nunito'] font-semibold">
                             {article.author && (
                                 <span className="inline-flex items-center gap-2"><User className="w-4 h-4" /> {article.author}</span>
+                            )}
+                            {article.reviewer && (
+                                <span className="inline-flex items-center gap-2"><BadgeCheck className="w-4 h-4" /> Reviewed by {article.reviewer}</span>
                             )}
                             {article.date && (
                                 <span className="inline-flex items-center gap-2"><Calendar className="w-4 h-4" /> {formatDate(article.date)}</span>
