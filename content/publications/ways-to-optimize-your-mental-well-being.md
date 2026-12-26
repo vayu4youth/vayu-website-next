@@ -1,7 +1,7 @@
 ---
 title: "Ways to Optimize Your Mental Well-being"
 author: "Diviya Verma"
-reviewer: "Dr. Rajinder Gandhi"
+reviewer: ""
 date: "2026-12-26"
 categories: ["health"]
 summary: "How nutrition, exercise, sleep, better habits, and practices like yoga and mindfulness can support your mental health."
