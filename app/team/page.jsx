@@ -96,7 +96,7 @@ export default function Team() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
-                className="w-full bg-gradient-to-br from-[#EFA92A] to-orange-50 rounded-2xl p-6 border border-orange-100 hover:border-[#D7572A] hover:shadow-xl transition-shadow transition-colors duration-300 text-center flex flex-col items-center"
+                className="w-full bg-gradient-to-br from-glow to-orange-50 rounded-2xl p-6 border border-orange-100 hover:border-ember hover:shadow-xl transition-shadow transition-colors duration-300 text-center flex flex-col items-center"
             >
                 <div className="w-24 h-24 mb-4 rounded-full overflow-hidden bg-orange-100 border-2 border-orange-200 shrink-0">
                     {member.image ? (
@@ -116,13 +116,13 @@ export default function Team() {
                     )}
                 </div>
 
-                <h3 className="text-xl font-bold text-[#790016] mb-1 font-['Playfair_Display']">
+                <h3 className="text-xl font-bold text-maroon mb-1 font-['Playfair_Display']">
                     {member.name}
                 </h3>
-                <p className="text-[#D7572A] font-medium mb-3 font-['Source_Sans_3']">
+                <p className="text-ember font-medium mb-3 font-['Source_Sans_3']">
                     {member.role}
                 </p>
-                <p className="text-sm text-[#790016] mb-6 font-nunito flex-grow">
+                <p className="text-sm text-maroon mb-6 font-nunito flex-grow">
                     {member.bio}
                 </p>
 
@@ -137,7 +137,7 @@ export default function Team() {
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
-                                className="w-5 h-5 text-[#D7572A] hover:text-[#790016] cursor-pointer transition-colors"
+                                className="w-5 h-5 text-ember hover:text-maroon cursor-pointer transition-colors"
                             >
                                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
                                 <rect width="4" height="12" x="2" y="9" />
@@ -147,7 +147,7 @@ export default function Team() {
                     )}
                     {member.email && (
                         <a href={`mailto:${member.email}`} title="Send Email">
-                            <Mail className="w-5 h-5 text-[#D7572A] hover:text-[#790016] cursor-pointer transition-colors" />
+                            <Mail className="w-5 h-5 text-ember hover:text-maroon cursor-pointer transition-colors" />
                         </a>
                     )}
                 </div>
@@ -156,7 +156,7 @@ export default function Team() {
     }
 
     return (
-        <div className="min-h-screen px-6 py-20 bg-white">
+        <div className="min-h-screen px-6 py-20 bg-surface">
             <div className="max-w-7xl mx-auto">
 
                 <motion.div
@@ -165,10 +165,10 @@ export default function Team() {
                     transition={{ duration: 0.6 }}
                     className="text-center mb-20"
                 >
-                    <h1 className="text-5xl md:text-6xl font-bold mb-6 text-[#790016] font-['Playfair_Display']">
+                    <h1 className="text-5xl md:text-6xl font-bold mb-6 text-maroon font-['Playfair_Display']">
                         Meet Our Team
                     </h1>
-                    <p className="text-xl text-[#C42727] max-w-2xl mx-auto font-['Source_Sans_3']">
+                    <p className="text-xl text-crimson max-w-2xl mx-auto font-['Source_Sans_3']">
                         The dedicated individuals working behind the scenes to make VAYU possible.
                     </p>
                 </motion.div>
@@ -182,10 +182,10 @@ export default function Team() {
                             transition={{ delay: sectionIndex * 0.15, duration: 0.6 }}
                         >
                             <div className="text-center mb-8">
-                                <h2 className="text-2xl md:text-3xl font-bold text-[#790016] font-['Playfair_Display'] mb-1">
+                                <h2 className="text-2xl md:text-3xl font-bold text-maroon font-['Playfair_Display'] mb-1">
                                     {section.label}
                                 </h2>
-                                <p className="text-sm text-[#D7572A] font-['Source_Sans_3'] uppercase tracking-widest">
+                                <p className="text-sm text-ember font-['Source_Sans_3'] uppercase tracking-widest">
                                     {section.subtitle}
                                 </p>
                                 <div className="mt-3 mx-auto w-16 h-0.5 bg-[#EFA92A] rounded-full" />

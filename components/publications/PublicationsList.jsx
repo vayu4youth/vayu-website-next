@@ -15,13 +15,13 @@ function FilterButton({ active, onClick, children, count }) {
             className={`flex items-center gap-2 px-6 py-3 rounded-full font-['Playfair_Display'] font-semibold transition-colors duration-300 ${
                 active
                     ? "bg-[#D7572A] text-white shadow-sm"
-                    : "bg-orange-100 text-[#D7572A] hover:bg-[#FDE2C4]"
+                    : "bg-orange-100 text-ember hover:bg-peach"
             }`}
         >
             {children}
             <span
                 className={`text-xs font-bold font-['Nunito'] px-2 py-0.5 rounded-full ${
-                    active ? "bg-white/25 text-white" : "bg-white text-[#D7572A]"
+                    active ? "bg-white/25 text-white" : "bg-surface text-ember"
                 }`}
             >
                 {count}
@@ -93,12 +93,12 @@ export default function PublicationsList({ articles }) {
                     className="py-16 border-t border-dashed border-[#F09304]/40 text-center"
                 >
                     <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-orange-100 mb-6 shadow-sm">
-                        <BookOpenText className="w-7 h-7 text-[#D7572A]" />
+                        <BookOpenText className="w-7 h-7 text-ember" />
                     </div>
-                    <h2 className="text-2xl md:text-3xl text-[#790016] font-['Playfair_Display'] font-semibold italic">
+                    <h2 className="text-2xl md:text-3xl text-maroon font-['Playfair_Display'] font-semibold italic">
                         {selectedName ? `${selectedName} articles coming soon...` : "Articles coming soon..."}
                     </h2>
-                    <p className="text-[#C42727] mt-3 font-medium text-lg">
+                    <p className="text-crimson mt-3 font-medium text-lg">
                         Stay tuned to our WhatsApp and Instagram for updates!
                     </p>
                 </motion.div>

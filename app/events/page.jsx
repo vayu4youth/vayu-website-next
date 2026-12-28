@@ -30,7 +30,7 @@ function EventTile({ event, isPast }) {
                     className={`flex flex-col md:flex-row border rounded-3xl overflow-hidden mb-8 transition-all duration-300 ${
                         isPast
                             ? "bg-gray-50 border-gray-200 opacity-75"
-                            : "bg-white border-orange-100 hover:shadow-xl shadow-sm"
+                            : "bg-surface border-orange-100 hover:shadow-xl shadow-sm"
                     }`}
                 >
                     <div className={`md:w-64 p-10 flex flex-col items-center justify-center shrink-0 ${
@@ -44,13 +44,13 @@ function EventTile({ event, isPast }) {
                     </div>
 
                     <div className="p-8 flex-1 flex flex-col justify-center">
-                        <h3 className={`text-3xl font-['Playfair_Display'] font-bold mb-4 ${isPast ? "text-gray-500" : "text-[#790016]"}`}>
+                        <h3 className={`text-3xl font-['Playfair_Display'] font-bold mb-4 ${isPast ? "text-gray-500" : "text-maroon"}`}>
                             {event.title}
                         </h3>
-                        <p className={`${isPast ? "text-gray-400" : "text-[#C42727]"} mb-6 font-medium leading-relaxed`}>
+                        <p className={`${isPast ? "text-gray-400" : "text-crimson"} mb-6 font-medium leading-relaxed`}>
                             {event.description}
                         </p>
-                        <div className={`flex items-center gap-2 font-bold ${isPast ? "text-gray-400" : "text-[#D7572A]"}`}>
+                        <div className={`flex items-center gap-2 font-bold ${isPast ? "text-gray-400" : "text-ember"}`}>
                             {isPast ? "View Recap" : "View Details"} <ArrowRight className="w-5 h-5" />
                         </div>
                     </div>
@@ -66,12 +66,12 @@ export default function Events() {
     const pastEvents = allEvents.filter(event => event.date < today);
 
     return (
-        <div className="bg-white px-6 py-12 md:py-20 flex flex-col items-center">
+        <div className="bg-surface px-6 py-12 md:py-20 flex flex-col items-center">
             <div className="max-w-4xl w-full mx-auto">
 
                 {upcomingEvents.length > 0 && (
                     <div className="mb-20">
-                        <h1 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] text-[#790016] mb-12 border-b border-orange-100 pb-4 text-center md:text-left">
+                        <h1 className="text-4xl md:text-5xl font-bold font-['Playfair_Display'] text-maroon mb-12 border-b border-orange-100 pb-4 text-center md:text-left">
                             Upcoming Events
                         </h1>
                         {upcomingEvents.map(event => (
@@ -100,12 +100,12 @@ export default function Events() {
                     className="mt-20 py-16 border-t border-dashed border-[#F09304]/40 text-center w-full"
                 >
                     <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-orange-100 mb-6 shadow-sm">
-                        <Calendar className="w-7 h-7 text-[#D7572A]" />
+                        <Calendar className="w-7 h-7 text-ember" />
                     </div>
-                    <h2 className="text-2xl md:text-3xl text-[#790016] font-['Playfair_Display'] font-semibold italic">
+                    <h2 className="text-2xl md:text-3xl text-maroon font-['Playfair_Display'] font-semibold italic">
                         More events coming soon...
                     </h2>
-                    <p className="text-[#C42727] mt-3 font-medium text-lg">
+                    <p className="text-crimson mt-3 font-medium text-lg">
                         Stay tuned to our WhatsApp and Instagram for updates!
                     </p>
                 </motion.div>

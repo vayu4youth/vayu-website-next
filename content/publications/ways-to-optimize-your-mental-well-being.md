@@ -5,7 +5,7 @@ reviewer: "Dr. Rajinder Gandhi"
 date: "2026-12-26"
 categories: ["health"]
 summary: "How nutrition, exercise, sleep, better habits, and practices like yoga and mindfulness can support your mental health."
-thumbnail: ""
+thumbnail: "/images/publications/mental-well-being.jpg"
 ---
 
 Just in 2025, 49,000 people died by suicide just in the US. Across the globe, mental health has become an increasing issue in recent years. In fact, 75% of adults in the US report feeling high levels of frequent stress. At this time, we must acknowledge ways to optimize mental health to help us function more efficiently. While taking medications is an option, it is not the healthiest one, as they often don’t consider every aspect of the problem and cause side effects. The goal is now to take a more natural approach that will not only complement the medications but possibly reduce the need for them.

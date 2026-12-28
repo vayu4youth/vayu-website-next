@@ -49,13 +49,13 @@ export default async function ArticlePage({ params }) {
     const more = getAllArticles().filter((a) => a.slug !== slug).slice(0, 3).map(toCard);
 
     return (
-        <div className="w-full bg-white min-h-screen">
-            <section className="px-6 pt-10 pb-14 md:pt-14 md:pb-20 bg-linear-to-br from-[#EFA92A] to-orange-50">
+        <div className="w-full bg-surface min-h-screen">
+            <section className="hero px-6 pt-10 pb-14 md:pt-14 md:pb-20 bg-linear-to-br from-glow to-orange-50">
                 <div className="max-w-3xl mx-auto">
                     <FadeIn>
                         <Link
                             href="/publications"
-                            className="inline-flex items-center gap-2 text-[#790016] hover:text-[#C42727] font-semibold font-['Playfair_Display'] mb-8 transition-colors"
+                            className="inline-flex items-center gap-2 text-maroon hover:text-crimson font-semibold font-['Playfair_Display'] mb-8 transition-colors"
                         >
                             <ArrowLeft className="w-4 h-4" /> Publications
                         </Link>
@@ -66,7 +66,7 @@ export default async function ArticlePage({ params }) {
                                     <Link
                                         key={cat.slug}
                                         href={`/publications?category=${cat.slug}`}
-                                        className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/60 backdrop-blur-sm border border-[#F09304]/30 text-sm font-bold text-[#D7572A] hover:bg-white/80 transition-colors font-['Nunito']"
+                                        className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-veil/60 backdrop-blur-sm border border-[#F09304]/30 text-sm font-bold text-ember hover:bg-veil/80 transition-colors font-['Nunito']"
                                     >
                                         <cat.icon className="w-4 h-4" /> {cat.name}
                                     </Link>
@@ -74,17 +74,17 @@ export default async function ArticlePage({ params }) {
                             </div>
                         )}
 
-                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-[#790016] font-['Playfair_Display']">
+                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-maroon font-['Playfair_Display']">
                             {article.title}
                         </h1>
 
                         {article.summary && (
-                            <p className="text-xl md:text-2xl italic leading-relaxed text-[#C42727] font-['Source_Sans_3'] mb-8">
+                            <p className="text-xl md:text-2xl italic leading-relaxed text-crimson font-['Source_Sans_3'] mb-8">
                                 {article.summary}
                             </p>
                         )}
 
-                        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-6 border-t border-[#F09304]/50 text-[#D7572A] font-['Nunito'] font-semibold">
+                        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-6 border-t border-[#F09304]/50 dark:border-white/15 text-ember font-['Nunito'] font-semibold">
                             {article.author && (
                                 <span className="inline-flex items-center gap-2"><User className="w-4 h-4" /> {article.author}</span>
                             )}
@@ -120,7 +120,7 @@ export default async function ArticlePage({ params }) {
                 <div className="max-w-6xl mx-auto pt-16 border-t border-dashed border-[#F09304]/40">
                     {more.length > 0 && (
                         <>
-                            <h2 className="text-3xl md:text-4xl font-bold mb-10 text-center text-[#790016] font-['Playfair_Display']">
+                            <h2 className="text-3xl md:text-4xl font-bold mb-10 text-center text-maroon font-['Playfair_Display']">
                                 Keep Reading
                             </h2>
                             <div className="flex flex-wrap justify-center gap-8 mb-12">

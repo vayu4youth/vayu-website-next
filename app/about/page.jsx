@@ -33,7 +33,7 @@ const values = [
 
 export default function About() {
     return (
-        <div className="min-h-screen bg-white px-6 py-12">
+        <div className="min-h-screen bg-surface px-6 py-12">
             <div className="max-w-6xl mx-auto">
 
                 <motion.div
@@ -42,10 +42,10 @@ export default function About() {
                     transition={{ duration: 0.8 }}
                     className="text-center mb-20"
                 >
-                    <h1 className="text-5xl md:text-6xl font-bold mb-6 text-[#790016] font-['Playfair_Display']">
+                    <h1 className="text-5xl md:text-6xl font-bold mb-6 text-maroon font-['Playfair_Display']">
                         About VAYU
                     </h1>
-                    <p className="text-xl max-w-3xl italic mx-auto leading-relaxed text-[#C42727] font-['Source_Sans_3']">
+                    <p className="text-xl max-w-3xl italic mx-auto leading-relaxed text-crimson font-['Source_Sans_3']">
                         An APSA initiative reconnecting Hindu youth with their cultural and spiritual heritage
                     </p>
                 </motion.div>
@@ -54,12 +54,12 @@ export default function About() {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.3 }}
-                    className="bg-linear-to-br from-[#EFA92A] to-orange-50 rounded-3xl p-8 md:p-12 border border-orange-200 shadow-lg mb-20"
+                    className="bg-linear-to-br from-glow to-orange-50 rounded-3xl p-8 md:p-12 border border-orange-200 shadow-lg mb-20"
                 >
-                    <h2 className="text-3xl md:text-4xl font-bold mb-6 text-center text-[#D7572A] font-['Playfair_Display']">
+                    <h2 className="text-3xl md:text-4xl font-bold mb-6 text-center text-ember font-['Playfair_Display']">
                         A Note from the Founder
                     </h2>
-                    <div className="space-y-6 text-lg md:text-xl leading-relaxed text-[#790016] font-['Source_Sans_3']">
+                    <div className="space-y-6 text-lg md:text-xl leading-relaxed text-maroon font-['Source_Sans_3']">
                         <p>Dear Friends,</p>
                         <p>
                             <i>VAYU</i>, short for Vedic Association for Youth Unity, is not merely an organization. It is a vision.
@@ -78,7 +78,7 @@ export default function About() {
                             working collectively for the greater good of the world. If the youth understand the need for change today,
                             the day is not far when the world as a whole will walk this noble path.
                         </p>
-                        <p className="pt-4 text-[#D7572A] font-['Source_Sans_3']">
+                        <p className="pt-4 text-ember font-['Source_Sans_3']">
                             With gratitude,<br/>
                             <span className="font-bold text-2xl font-['Playfair_Display']">Karanveer Arora</span>
                         </p>
@@ -90,7 +90,7 @@ export default function About() {
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 1.0 }}
-                        className="text-4xl md:text-5xl font-bold mb-12 text-center text-[#790016] font-['Playfair_Display']"
+                        className="text-4xl md:text-5xl font-bold mb-12 text-center text-maroon font-['Playfair_Display']"
                     >
                         Our Core Values
                     </motion.h2>
@@ -102,15 +102,15 @@ export default function About() {
                                 initial={{ opacity: 0, y: 30 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ duration: 0.6, delay: 1.2 + (index * 0.1) }}
-                                className="bg-linear-to-br from-[#EFA92A] to-orange-50 rounded-2xl p-8 border border-orange-200 shadow-lg hover:shadow-2xl hover:border-[#D7572A] transition-all duration-300 w-full max-w-[350px]"
+                                className="bg-linear-to-br from-glow to-orange-50 rounded-2xl p-8 border border-orange-200 shadow-lg hover:shadow-2xl hover:border-ember transition-all duration-300 w-full max-w-[350px]"
                             >
                                 <div className="w-16 h-16 rounded-full bg-linear-to-br from-[#F09304] to-orange-600 flex items-center justify-center mb-6 mx-auto shadow-lg">
                                     <value.icon className="w-8 h-8 text-white" />
                                 </div>
-                                <h3 className="text-2xl font-bold mb-4 text-center text-[#C42727] font-['Playfair_Display']">
+                                <h3 className="text-2xl font-bold mb-4 text-center text-crimson font-['Playfair_Display']">
                                     {value.title}
                                 </h3>
-                                <p className="text-center leading-relaxed text-[#790016] font-nunito">
+                                <p className="text-center leading-relaxed text-maroon font-nunito">
                                     {value.description}
                                 </p>
                             </motion.div>

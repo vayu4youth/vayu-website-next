@@ -4,7 +4,7 @@ author: "Antara Malge"
 date: "2026-11-24"
 categories: ["philosophy"]
 summary: "The ten principles Swami Dayanand Saraswati set out for Arya Samaj in 1875, and how each one still applies to modern problems like misinformation and discrimination."
-thumbnail: ""
+thumbnail: "/images/publications/10-principles.jpg"
 ---
 
 Arya Samaj is a Hindu reform movement founded in Bombay in 1875 by Swami Dayanand Saraswati. The movement was created to revive what Dayanand understood as the original teaching of the Vedas and to encourage people to live according to truth, knowledge, righteousness, and social responsibility. The ten principles of Arya Samaj provide a framework for understanding God, seeking knowledge, accepting truth, acting ethically, and working for the welfare of society. Although these principles were established 150 years ago, many of their ideas still apply to modern issues such as misinformation and discrimination.
@@ -17,7 +17,7 @@ This principle places knowledge at the foundation of human life. From the Arya S
 
 ### Principle 2
 
-> God is existent, Conscious, All beautitude, Formless, Almighty, Just, Merciful, Unbegotten, Infinite, Unchangeable, Beginningless, Incomparable, the support of All, the Lord or all, All-pervading, Omniscient and Controller of All from within, Evermature, Imperishable, Fearless, Eternal, Pure and Creator of the universe. IT alone must be worshipped.
+> God is existent, Conscious, All beatitude, Formless, Almighty, Just, Merciful, Unbegotten, Infinite, Unchangeable, Beginningless, Incomparable, the support of All, the Lord of all, All-pervading, Omniscient and Controller of All from within, Evermature, Imperishable, Fearless, Eternal, Pure and Creator of the universe. IT alone must be worshipped.
 
 This principle presents justice and mercy as qualities associated with God. These qualities can also influence how a person thinks about their own behavior. It means trying to be fair while also being compassionate.
 

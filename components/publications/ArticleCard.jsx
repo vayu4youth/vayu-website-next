@@ -11,7 +11,7 @@ export default function ArticleCard({ article }) {
         <Link href={`/publications/${article.slug}`} className="block h-full group">
             <motion.div
                 whileHover={{ scale: 1.02 }}
-                className="h-full flex flex-col bg-white border border-orange-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300"
+                className="h-full flex flex-col bg-surface dark:bg-orange-50 border border-orange-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300"
             >
                 <div className="aspect-[4/3] overflow-hidden">
                     <ArticleThumbnail article={article} />
@@ -22,7 +22,7 @@ export default function ArticleCard({ article }) {
                             {cats.map((c) => c.name).join(" · ")}
                         </p>
                     )}
-                    <h3 className="text-xl md:text-2xl font-bold leading-snug text-[#790016] group-hover:text-[#C42727] transition-colors font-['Playfair_Display']">
+                    <h3 className="text-xl md:text-2xl font-bold leading-snug text-maroon group-hover:text-crimson transition-colors font-['Playfair_Display']">
                         {article.title}
                     </h3>
                 </div>

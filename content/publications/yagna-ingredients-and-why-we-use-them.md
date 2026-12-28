@@ -4,7 +4,7 @@ author: "Aryodaya Dev"
 date: "2026-11-24"
 categories: ["philosophy", "environment"]
 summary: "What we offer into the Havan, why Maharshi Dayanand divided it into four kinds of ingredients, and how Yajña cares for both the outer and the inner environment."
-thumbnail: ""
+thumbnail: "/images/publications/yagna-havan.jpg"
 ---
 
 Yajña is one of the greatest acts in the universe. If I say that **all great things are, in some way, Yajña**, it would not be wrong. The Śatapatha Brāhmaṇa states:

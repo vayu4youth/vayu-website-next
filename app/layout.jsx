@@ -11,10 +11,15 @@ export const metadata = {
     },
 };
 
+// Runs before the page is drawn so dark mode never flashes white first.
+// The site starts in light mode; dark is only used if the visitor picked it with the toggle.
+const themeScript = `(function(){try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}})()`;
+
 export default function RootLayout({ children }) {
     return (
-        <html lang="en">
+        <html lang="en" suppressHydrationWarning>
         <head>
+            <script dangerouslySetInnerHTML={{ __html: themeScript }} />
             <link rel="preconnect" href="https://fonts.googleapis.com" />
             <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
 
