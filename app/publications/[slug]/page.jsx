@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ArrowLeft, ArrowRight, BadgeCheck, Calendar, Clock, User } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Calendar, ChevronDown, Clock, User } from "lucide-react";
 import { getAllArticles, getArticle, toCard, formatDate } from "@/lib/publications/articles";
 import { getCategory } from "@/lib/publications/categories";
 import FadeIn from "@/components/publications/FadeIn";
@@ -30,6 +30,21 @@ export async function generateMetadata({ params }) {
     };
 }
 
+// Splits a closing "## Sources" or "## References" section off the article so it can be
+// shown collapsed. Articles without one are returned unchanged.
+function splitSources(content) {
+    const match = content.match(/^##[ \t]+(Sources|References)[ \t]*\r?\n([\s\S]*)$/im);
+    if (!match || /^#{1,2}[ \t]/m.test(match[2])) return { body: content, sources: null };
+    return {
+        body: content.slice(0, match.index),
+        sources: {
+            title: match[1],
+            content: match[2],
+            count: (match[2].match(/^(?:[-*+]|\d+[.)])[ \t]/gm) || []).length,
+        },
+    };
+}
+
 // External links open in a new tab; internal links stay in the site.
 const markdownComponents = {
     a: ({ href = "", children }) =>
@@ -45,6 +60,7 @@ export default async function ArticlePage({ params }) {
     const article = getArticle(slug);
     if (!article) notFound();
 
+    const { body, sources } = splitSources(article.content);
     const cats = article.categories.map(getCategory).filter(Boolean);
     const more = getAllArticles().filter((a) => a.slug !== slug).slice(0, 3).map(toCard);
 
@@ -111,8 +127,25 @@ export default async function ArticlePage({ params }) {
             <article className="px-6 py-12 md:py-16">
                 <FadeIn delay={0.2} className="max-w-3xl mx-auto article-body">
                     <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
-                        {article.content}
+                        {body}
                     </ReactMarkdown>
+
+                    {sources && (
+                        <details className="article-sources group">
+                            <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer rounded-2xl list-none [&::-webkit-details-marker]:hidden hover:text-ember transition-colors">
+                                <span className="font-semibold font-['Playfair_Display']">
+                                    {sources.title}
+                                    {sources.count > 0 && ` (${sources.count})`}
+                                </span>
+                                <ChevronDown className="w-5 h-5 shrink-0 text-ember transition-transform duration-300 group-open:rotate-180" />
+                            </summary>
+                            <div className="px-6 pt-3 pb-6">
+                                <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+                                    {sources.content}
+                                </ReactMarkdown>
+                            </div>
+                        </details>
+                    )}
                 </FadeIn>
             </article>
 

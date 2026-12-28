@@ -34,3 +34,8 @@ Write the first paragraph here. Leave a blank line between paragraphs.
 
 - A bulleted list
 - Second item
+
+## Sources
+
+- A last section called "Sources" or "References" is collapsed automatically; readers click to open it.
+- <https://example.com>
