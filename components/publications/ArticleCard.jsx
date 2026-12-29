@@ -25,6 +25,11 @@ export default function ArticleCard({ article }) {
                     <h3 className="text-xl md:text-2xl font-bold leading-snug text-maroon group-hover:text-crimson transition-colors font-['Playfair_Display']">
                         {article.title}
                     </h3>
+                    {article.author && (
+                        <p className="mt-2 text-ember font-semibold font-['Source_Sans_3']">
+                            By {article.author}
+                        </p>
+                    )}
                 </div>
             </motion.div>
         </Link>
