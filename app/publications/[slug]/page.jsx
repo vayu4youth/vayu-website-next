@@ -30,10 +30,10 @@ export async function generateMetadata({ params }) {
     };
 }
 
-// Splits a closing "## Sources" or "## References" section off the article so it can be
+// Splits a closing "## Sources", "## References" or "## Works Cited" section off the article so it can be
 // shown collapsed. Articles without one are returned unchanged.
 function splitSources(content) {
-    const match = content.match(/^##[ \t]+(Sources|References)[ \t]*\r?\n([\s\S]*)$/im);
+    const match = content.match(/^##[ \t]+(Sources|References|Works Cited)[ \t]*\r?\n([\s\S]*)$/im);
     if (!match || /^#{1,2}[ \t]/m.test(match[2])) return { body: content, sources: null };
     return {
         body: content.slice(0, match.index),
